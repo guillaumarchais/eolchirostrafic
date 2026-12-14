@@ -132,7 +132,7 @@ div.stAlert > div { font-size: 13px; }
 
 # ── Titre + description (toujours visibles, page d'accueil incluse) ───────────
 st.title(t["app_title"])
-st.markdown(t["app_description"])
+st.markdown(t["app_description"], unsafe_allow_html=True)
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Fonctions utilitaires
