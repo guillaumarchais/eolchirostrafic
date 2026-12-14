@@ -14,7 +14,7 @@ LANGUAGES = {
             "(Bimodality Coefficient + Dip test de Hartigan) pour valider l'applicabilité de la méthode par espèce, "
             "propose une **vue phénologique**, un **rapport rédactionnel** prêt à intégrer dans une étude d'impact, "
             "et un module **bridage adaptatif** pour optimiser les seuils vent/température/horaires en fonction "
-            "de l'activité résiduelle des chauves-souris.  "
+            "de l'activité résiduelle des chauves-souris. "
             "Application conçue par "
             '<a href="https://fr.tipeee.com/guillaumarchais-ecologie" '
             'class="tipeee-project-cart-simple" '
@@ -655,7 +655,7 @@ LANGUAGES = {
             "inter-pass interval distribution (Bimodality Coefficient + Hartigan's Dip test) to validate the "
             "method's applicability per species, provides a **phenological view**, a ready-to-use **report text** "
             "for environmental impact assessments, and an **adaptive curtailment** module to optimise wind/"
-            "temperature/time thresholds based on residual bat activity."
+            "temperature/time thresholds based on residual bat activity. "
             "Application designed by "
             '<a href="https://fr.tipeee.com/guillaumarchais-ecologie" '
             'class="tipeee-project-cart-simple" '
