@@ -656,6 +656,10 @@ LANGUAGES = {
             "method's applicability per species, provides a **phenological view**, a ready-to-use **report text** "
             "for environmental impact assessments, and an **adaptive curtailment** module to optimise wind/"
             "temperature/time thresholds based on residual bat activity."
+            "Application designed by "
+            '<a href="https://fr.tipeee.com/guillaumarchais-ecologie" '
+            'class="tipeee-project-cart-simple" '
+            'data-orientation="grid" data-rewards="1">Guillaume Marchais</a>.'
         ),
         "author_credit": "Application designed by Guillaume Marchais",
 
